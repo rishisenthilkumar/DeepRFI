@@ -1,0 +1,21 @@
+{
+ "partly_affected_channels": {
+  "precision": 0.9683828508965429,
+  "recall": 0.9582561412460523,
+  "f1": 0.9632928823027702,
+  "false_flag_rate": 0.002734862865823457,
+  "median_image_f1": 0.9638015730569537,
+  "bins": 17894912
+ },
+ "always_on_channels": {
+  "precision": 0.9991660141499599,
+  "recall": 0.9771737086436312,
+  "f1": 0.9880474984508137,
+  "false_flag_rate": 0.4897959183673469,
+  "median_image_f1": 1.0,
+  "bins": 442112
+ },
+ "share_of_rfi_bins_in_always_on_channels": 0.23478898742903834,
+ "n_partly_affected_channels": 69902,
+ "partly_affected_channels_flagged_whole": 10
+}
